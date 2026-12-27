@@ -6,6 +6,12 @@ The format is based on Keep a Changelog and this project follows Semantic Versio
 
 ## [Unreleased]
 
+### Architecture decision records - 2026-12-27
+
+- Added `docs/adr/` with an index, a template and six records: the practice itself, private endpoints instead of NAT, the private API default, the operator-run bootstrap, OIDC with separate plan and apply roles, and validation without cloud credentials.
+- Records 0002 to 0006 document decisions implemented on 2026-10-23. No Terraform, workflow or behavior changed.
+- Linked the records from a new "Key Decisions" section and from the documentation table in `README.md`.
+
 ### Repository rename - 2026-12-25
 
 - Renamed the repository from `cloudkube-eks-terraform-pipeline-enb` to `cloudkube-eks-terraform-pipeline`. GitHub redirects the old URLs.
