@@ -6,6 +6,11 @@ The format is based on Keep a Changelog and this project follows Semantic Versio
 
 ## [Unreleased]
 
+### Live validation runbook - 2026-12-27
+
+- Added `docs/LIVE_VALIDATION.md`, a plan for the first validation in an AWS account: two scope levels, a conditional cost estimate, the evidence to collect, teardown checks and the documents to update afterwards.
+- The runbook has not been executed. No AWS resource was created and no Terraform or workflow file changed.
+
 ### Architecture decision records - 2026-12-27
 
 - Added `docs/adr/` with an index, a template and six records: the practice itself, private endpoints instead of NAT, the private API default, the operator-run bootstrap, OIDC with separate plan and apply roles, and validation without cloud credentials.

@@ -59,7 +59,7 @@ Nodes and the control plane sit in private subnets and reach AWS services throug
 | Live AWS deployment | Not validated | No AWS authentication, plan, apply, bootstrap provisioning or state migration has been run. |
 | Runtime behavior | Not validated | Node bootstrap, add-on operation, security-group attachments and private-endpoint connectivity are unproven. |
 
-Results were recorded on 2026-10-23. See [TEST_RESULTS.md](docs/TEST_RESULTS.md) for commands and limits, and [PROJECT_STATUS.md](docs/PROJECT_STATUS.md) for the backlog.
+Results were recorded on 2026-10-23. See [TEST_RESULTS.md](docs/TEST_RESULTS.md) for commands and limits, and [PROJECT_STATUS.md](docs/PROJECT_STATUS.md) for the backlog. The steps to close the two unvalidated rows are in the [live validation runbook](docs/LIVE_VALIDATION.md).
 
 ## Key Decisions
 
@@ -227,6 +227,7 @@ What it does provide is a solid, reviewable EKS infrastructure baseline that can
 | [Bootstrap runbook](bootstrap/README.md) | State bucket, KMS key and GitHub plan/apply roles |
 | [COMPATIBILITY.md](docs/COMPATIBILITY.md) | Kubernetes and EKS version baseline and support dates |
 | [TEST_RESULTS.md](docs/TEST_RESULTS.md) | Checks that were run, their results and their limits |
+| [LIVE_VALIDATION.md](docs/LIVE_VALIDATION.md) | Runbook for the first validation in an AWS account: scope, cost, evidence and teardown. Not executed yet |
 | [PROJECT_STATUS.md](docs/PROJECT_STATUS.md) | Current status and prioritized backlog |
 | [IMPROVEMENTS.md](docs/IMPROVEMENTS.md) | Changes applied during the repository review |
 | [ARCHITECTURE_IMPROVEMENTS.md](docs/ARCHITECTURE_IMPROVEMENTS.md) | Earlier audit with five proposed architectural improvements |
