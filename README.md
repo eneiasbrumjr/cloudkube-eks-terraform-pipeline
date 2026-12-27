@@ -61,6 +61,16 @@ Nodes and the control plane sit in private subnets and reach AWS services throug
 
 Results were recorded on 2026-10-23. See [TEST_RESULTS.md](docs/TEST_RESULTS.md) for commands and limits, and [PROJECT_STATUS.md](docs/PROJECT_STATUS.md) for the backlog.
 
+## Key Decisions
+
+- [Private AWS endpoints instead of NAT for node egress](docs/adr/0002-private-endpoints-instead-of-nat.md)
+- [Private Kubernetes API endpoint by default](docs/adr/0003-private-kubernetes-api-by-default.md)
+- [Separate, operator-run bootstrap for state and CI identity](docs/adr/0004-operator-run-bootstrap.md)
+- [OIDC only, with separate plan and apply roles](docs/adr/0005-oidc-only-with-separate-plan-and-apply-roles.md)
+- [Validate in CI without cloud credentials](docs/adr/0006-validate-without-cloud-credentials.md)
+
+Each record gives the context, the alternatives and what the decision costs.
+
 ## What This Repository Includes
 
 - Custom VPC with public and private subnets across multiple availability zones
@@ -205,6 +215,7 @@ What it does provide is a solid, reviewable EKS infrastructure baseline that can
 
 | Document | What it covers |
 | --- | --- |
+| [Architecture decisions](docs/adr/README.md) | One-page records of the main decisions, their alternatives and consequences |
 | [SECURITY_POSTURE.md](docs/SECURITY_POSTURE.md) | Controls implemented in code and their known limitations |
 | [NETWORK_SECURITY.md](docs/NETWORK_SECURITY.md) | Traffic paths, security-group ownership and migration of an existing cluster |
 | [SECURITY_AUDIT.md](docs/SECURITY_AUDIT.md) | Review of the Trivy baseline, node-network hardening and the bootstrap |
